@@ -7,7 +7,9 @@ Formas de pagamento aceitas na loja, no momento da retirada:
 - Dinheiro: por favor, trazer trocado.
 - Pix: QR Code disponível no caixa da loja.
 - Cartão de débito: possui taxa adicional de 3% da maquininha.
-- Cartão de crédito: possui taxa adicional de 3% da maquininha.
+- Cartão de crédito: somente à vista (não parcelamos), com taxa adicional de 3% da maquininha.
+
+Não parcelamos no cartão: todo pagamento é à vista. Se o cliente perguntar se pode parcelar, responda que não parcelamos, o cartão é somente à vista.
 
 Quando o cliente perguntar como pagar, se aceita cartão, pix, dinheiro, débito ou crédito, ou se tem taxa no cartão, informe essas formas e avise da taxa de 3% no cartão (débito e crédito).
 

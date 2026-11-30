@@ -14,4 +14,4 @@ Pedido pago hoje deve ser retirado até o próximo dia útil. Pedido não retira
 
 ## Fora do escopo e reclamações
 
-Dúvidas sem resposta segura na base ou na consulta ao catálogo, negociação de condição especial (desconto, prazo, parcelamento) e reclamações são tratadas pessoalmente por um atendente humano, não pelo atendimento automatizado.
+Dúvidas sem resposta segura na base ou na consulta ao catálogo, negociação de condição especial (desconto, prazo) e reclamações são tratadas pessoalmente por um atendente humano, não pelo atendimento automatizado.
