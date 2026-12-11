@@ -317,7 +317,7 @@ function modelSupportsCustomTemperature(model) {
 function getAiClientAndModel() {
   const baseUrl = env.aiBaseUrl || null;
   const apiKey = env.openaiApiKey || null;
-  const model = env.aiModel || 'gpt-5-mini';
+  const model = env.aiModel || 'gpt-5.4-mini';
 
   if (!apiKey) {
     throw new Error('OPENAI_API_KEY não configurada no ambiente.');
@@ -549,7 +549,8 @@ async function generateReply({ history = [], userText = '', messageId = null, cl
     };
 
     if (modelSupportsCustomTemperature(model)) request.temperature = 0.4;
-    else request.reasoning_effort = 'low';
+    // gpt-5.4+ no chat completions só aceita function tools com reasoning_effort 'none'
+    else request.reasoning_effort = allowTools ? 'none' : 'low';
 
     if (provider === 'openai') request.response_format = projeto.jsonSchema;
     if (allowTools) {

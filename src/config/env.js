@@ -18,7 +18,7 @@ const env = {
   wahaApiUrl: process.env.WAHA_API_URL,
   wahaApiKey: process.env.WAHA_API_KEY,
   wahaWebhookUrl: process.env.WAHA_WEBHOOK_URL,
-  aiModel: process.env.AI_MODEL || 'gpt-5-mini',
+  aiModel: process.env.AI_MODEL || 'gpt-5.4-mini',
   aiBaseUrl: process.env.AI_BASE_URL,
   openaiApiKey: process.env.OPENAI_API_KEY,
   typingMinMs: envNumber('TYPING_MIN_MS', 2500),
