@@ -489,6 +489,10 @@ function aceitaPedidoHoje(now = new Date()) {
   return diaSemana !== 'Sat' && diaSemana !== 'Sun';
 }
 
+// Fim de ano (desde 14/12/2026): a loja não separa pedidos pelo WhatsApp, em
+// nenhum dia, até segunda ordem. Voltar para false quando a separação voltar.
+const SEPARACAO_PAUSADA = true;
+
 // O LLM só recebia a data e dizia "estamos abertos até 13h" às 14h50 de sábado.
 // O servidor calcula se a loja está aberta agora; mesmos horários de rag/knowledge/hours.md.
 function statusLojaAgora(now = new Date()) {
@@ -521,15 +525,18 @@ async function generateReply({ history = [], userText = '', messageId = null, cl
 
   if (ragContext) console.log('[rag] contexto Camargo injetado na resposta');
 
-  const pedidosAbertos = aceitaPedidoHoje();
-  if (!pedidosAbertos) console.log(`${prefix} [ia] fim de semana | pedidos pelo WhatsApp fechados`);
+  const pedidosAbertos = !SEPARACAO_PAUSADA && aceitaPedidoHoje();
+  const avisoPedidosFechados = SEPARACAO_PAUSADA
+    ? '\nPeríodo de fim de ano: a loja não está separando pedidos pelo WhatsApp (siga a seção "Fim de ano: sem pedidos pelo WhatsApp").'
+    : '\nHoje é fim de semana: pedidos pelo WhatsApp fechados (siga a seção "Fim de semana: sem pedidos pelo WhatsApp").';
+  if (!pedidosAbertos) console.log(`${prefix} [ia] ${SEPARACAO_PAUSADA ? 'fim de ano' : 'fim de semana'} | pedidos pelo WhatsApp fechados`);
 
   const messages = [
     { role: 'system', content: systemPrompt },
     {
       role: 'system',
       content: `Data atual: ${getCurrentDate()} (${getCurrentWeekday()}), horário de Brasília. Use esta data para horário de funcionamento e validade do orçamento.\n${statusLojaAgora()}`
-        + (pedidosAbertos ? '' : '\nHoje é fim de semana: pedidos pelo WhatsApp fechados (siga a seção "Fim de semana: sem pedidos pelo WhatsApp").'),
+        + (pedidosAbertos ? '' : avisoPedidosFechados),
     },
     ...(ragContext ? [{ role: 'system', content: ragContext }] : []),
     ...history,
@@ -608,9 +615,9 @@ async function generateReply({ history = [], userText = '', messageId = null, cl
   }
 
   // Trava do servidor: mesmo que a IA marque a confirmação (ex: carrinho
-  // montado na sexta e confirmado no sábado), nada é registrado no fim de semana.
+  // montado na sexta e confirmado no sábado), nada é registrado com pedidos fechados.
   if (!pedidosAbertos && (parsedReply.confirmarPedido || parsedReply.orcamento)) {
-    console.warn(`${prefix} [ia] confirmação/orçamento ignorado no fim de semana`);
+    console.warn(`${prefix} [ia] confirmação/orçamento ignorado: pedidos pelo WhatsApp fechados`);
     parsedReply.confirmarPedido = false;
     parsedReply.orcamento = null;
   }
