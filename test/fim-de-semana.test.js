@@ -8,6 +8,9 @@ test('status da loja agora considera a hora de Brasília', () => {
   assert.match(statusLojaAgora(new Date('2026-11-13T14:51:00-03:00')), /aberta agora, até as 18h/); // sexta
   assert.match(statusLojaAgora(new Date('2026-11-13T08:30:00-03:00')), /ainda não abriu/);
   assert.match(statusLojaAgora(new Date('2026-11-13T18:00:00-03:00')), /já fechou.*18h/);
+  assert.match(statusLojaAgora(new Date('2026-12-16T16:14:00-03:00')), /Amanhã é dia útil.*18h/); // quarta
+  assert.match(statusLojaAgora(new Date('2026-11-13T16:00:00-03:00')), /Amanhã é sábado.*13h/); // sexta
+  assert.match(statusLojaAgora(new Date('2026-11-15T22:30:00-03:00')), /Amanhã é dia útil/); // domingo 22h30
 });
 
 test('pedidos pelo WhatsApp só de segunda a sexta, no horário de Brasília', () => {

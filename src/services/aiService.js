@@ -506,9 +506,15 @@ function statusLojaAgora(now = new Date()) {
   const hora = `${partes.hour}:${partes.minute}`;
   const fechaAs = ['Sat', 'Sun'].includes(partes.weekday) ? 13 : 18;
   const minutos = Number(partes.hour) * 60 + Number(partes.minute);
-  if (minutos < 9 * 60) return `Hora atual: ${hora}. A loja ainda não abriu hoje: abre às 09h e fecha às ${fechaAs}h.`;
-  if (minutos < fechaAs * 60) return `Hora atual: ${hora}. A loja está aberta agora, até as ${fechaAs}h.`;
-  return `Hora atual: ${hora}. A loja já fechou hoje (fechou às ${fechaAs}h). Nunca diga que está aberta hoje; informe o próximo dia de funcionamento.`;
+  // A IA dizia "amanhã das 9h às 13h" numa terça: usava o horário de fim de semana.
+  const diaAmanha = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Sao_Paulo', weekday: 'short' })
+    .format(new Date(now.getTime() + 24 * 60 * 60 * 1000));
+  const amanha = ['Sat', 'Sun'].includes(diaAmanha)
+    ? ` Amanhã é ${diaAmanha === 'Sat' ? 'sábado' : 'domingo'}: a loja abre das 09h às 13h.`
+    : ' Amanhã é dia útil: a loja abre das 09h às 18h.';
+  if (minutos < 9 * 60) return `Hora atual: ${hora}. A loja ainda não abriu hoje: abre às 09h e fecha às ${fechaAs}h.${amanha}`;
+  if (minutos < fechaAs * 60) return `Hora atual: ${hora}. A loja está aberta agora, até as ${fechaAs}h.${amanha}`;
+  return `Hora atual: ${hora}. A loja já fechou hoje (fechou às ${fechaAs}h). Nunca diga que está aberta hoje; informe o próximo dia de funcionamento.${amanha}`;
 }
 
 async function generateReply({ history = [], userText = '', messageId = null, clienteId = null, cliente = null }) {
