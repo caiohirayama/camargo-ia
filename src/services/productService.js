@@ -7,6 +7,9 @@ const { flowPrefix, errorSummary } = require('../utils/logContext');
 // por cliente, então só eles vêm do .env.
 const GESTAOCLICK_API_BASE = 'https://api.gestaoclick.com/api';
 const MAX_RESULTADOS = 8;
+// A API não expõe a "Conversão de unidade" do produto (1 Caixa = 12 Unidade):
+// o de-para vem do relatório de produtos, gerado por scripts/importar-conversao-unidades.py.
+const CONVERSAO_UNIDADES = require('../data/conversao-unidades.json');
 
 // O parâmetro `nome` da API do GestãoClick faz correspondência por substring
 // literal contra o nome cadastrado do produto (ex: "Skol 350ml FD/12"), sem
@@ -175,6 +178,9 @@ function normalizeProduto(produto) {
     ativo: produto?.ativo === '1',
     em_estoque: (Number(produto?.estoque) || 0) > 0,
     valor_venda: Number(produto?.valor_venda) || null,
+    // Quantas unidades de venda vêm na caixa da loja; 1 = já vendido por caixa/fardo;
+    // null = produto fora do de-para (a IA transfere em vez de chutar).
+    unidades_por_caixa: CONVERSAO_UNIDADES[produto?.codigo_interno]?.unidades ?? null,
     // Necessário pra fechar um orçamento no GestãoClick (POST /orcamentos
     // exige produto_id + variacao_id por item); todo produto tem ao menos
     // uma variação, mesmo sem `possui_variacao`.

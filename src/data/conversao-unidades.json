@@ -1,0 +1,982 @@
+{
+ "131": {
+  "nome": "Brahma Agudos 350ml FD/12",
+  "unidades": 1
+ },
+ "132": {
+  "nome": "Skol Agudos 350ml FD/12",
+  "unidades": 1
+ },
+ "153439": {
+  "nome": "Xereta Tubaína 2L FD/06",
+  "unidades": 1
+ },
+ "153440": {
+  "nome": "Xereta Guaraná 2L FD/06",
+  "unidades": 1
+ },
+ "153441": {
+  "nome": "Xereta Maçã 2L FD/06",
+  "unidades": 1
+ },
+ "153889": {
+  "nome": "Xereta Abacaxi 2L FD/06",
+  "unidades": 1
+ },
+ "1641": {
+  "nome": "Flying Horse 2L FD/06",
+  "unidades": 1
+ },
+ "17030": {
+  "nome": "Red Bull Tropical 250ml FD/24",
+  "unidades": 1
+ },
+ "17898970731181": {
+  "nome": "Coco Leve - Sal Limão 190g CX/30",
+  "unidades": 1
+ },
+ "17898970731228": {
+  "nome": "Coco Leve - Laranja 190g CX/30",
+  "unidades": 1
+ },
+ "17898970731471": {
+  "nome": "Coco Leve - White horse 190g CX/30",
+  "unidades": 1
+ },
+ "17898970731525": {
+  "nome": "Coco Leve - Busca Brisa CX/30",
+  "unidades": 1
+ },
+ "17898996082212": {
+  "nome": "Coco Leve - Maracujá 190g CX/30",
+  "unidades": 1
+ },
+ "17898996082229": {
+  "nome": "Coco Leve - Morango 190g CX/30",
+  "unidades": 1
+ },
+ "17898996082236": {
+  "nome": "Coco Leve - Maça Verde 190g CX/30",
+  "unidades": 1
+ },
+ "17898996082243": {
+  "nome": "Coco Leve - Limão 190g CX/30",
+  "unidades": 1
+ },
+ "17898996082250": {
+  "nome": "Coco Leve - Melancia 190g CX/30",
+  "unidades": 1
+ },
+ "1884": {
+  "nome": "Coca Cola 2L FD/06",
+  "unidades": 1
+ },
+ "1885": {
+  "nome": "Guaraná Antarctica 2L FD/06",
+  "unidades": 1
+ },
+ "1886": {
+  "nome": "Guaraná Antarctica Zero 2L FD/06",
+  "unidades": 1
+ },
+ "1896": {
+  "nome": "Coca Cola Zero  2L FD/06",
+  "unidades": 1
+ },
+ "19031": {
+  "nome": "Gin Rocks Sunset 1L",
+  "unidades": 6
+ },
+ "19032": {
+  "nome": "Gin Rocks Sicilian Lemon 1L",
+  "unidades": 6
+ },
+ "1905": {
+  "nome": "Fanta Uva 350ml FD/06",
+  "unidades": 1
+ },
+ "1935": {
+  "nome": "Guaraná Antarctica 350ml FD/12",
+  "unidades": 1
+ },
+ "19542": {
+  "nome": "Gin Eternity Tradicional 900ml",
+  "unidades": 6
+ },
+ "19543": {
+  "nome": "Gin Eternity Tropical Fruits 900ml",
+  "unidades": 6
+ },
+ "19544": {
+  "nome": "Gin Eternity Strawberry 900ml",
+  "unidades": 6
+ },
+ "19546": {
+  "nome": "Gin Eternity Watermelon 900ml",
+  "unidades": 6
+ },
+ "19547": {
+  "nome": "Gin Eternity Maça Verde 900ml",
+  "unidades": 6
+ },
+ "19548": {
+  "nome": "Gin Eternity Sevilla 900ml",
+  "unidades": 6
+ },
+ "1956": {
+  "nome": "Itubaina Long 355ml FD/12",
+  "unidades": 1
+ },
+ "19706": {
+  "nome": "Império Ultra Long 275ml CX/12",
+  "unidades": 1
+ },
+ "19756": {
+  "nome": "Beats Red Mix Long 269ml FD/12",
+  "unidades": 1
+ },
+ "19790": {
+  "nome": "Licor 43 Crème Brûlée 700ml",
+  "unidades": 6
+ },
+ "1984": {
+  "nome": "Coca Cola 350ml FD/12",
+  "unidades": 1
+ },
+ "1985": {
+  "nome": "Sprite 350ml FD/06",
+  "unidades": 1
+ },
+ "1993": {
+  "nome": "Fanta Laranja 350ml FD/06",
+  "unidades": 1
+ },
+ "2000462704803": {
+  "nome": "Buchanans 12 anos 1L",
+  "unidades": 12
+ },
+ "2001204035506": {
+  "nome": "Monster Ultra Zero 473ml FD/06",
+  "unidades": 1
+ },
+ "2001664214008": {
+  "nome": "Red Bull Tradicional 473ml FD/12",
+  "unidades": 1
+ },
+ "2001945442502": {
+  "nome": "Original One Way 300ml CX/12",
+  "unidades": 1
+ },
+ "2002990750000": {
+  "nome": "Coca Cola Zero 350ml FD/12",
+  "unidades": 1
+ },
+ "2004972617608": {
+  "nome": "Gin Rocks Seco 1L",
+  "unidades": 6
+ },
+ "2005097325300": {
+  "nome": "Red Bull Melancia 250ml FD/24",
+  "unidades": 1
+ },
+ "2005120811305": {
+  "nome": "Poty Laranja 2L FD/06",
+  "unidades": 1
+ },
+ "2005128323503": {
+  "nome": "Original 269ml FD/08",
+  "unidades": 1
+ },
+ "2006041744208": {
+  "nome": "Absolut Natural 1L",
+  "unidades": 12
+ },
+ "2006240663805": {
+  "nome": "Jack Daniel's Apple 1L",
+  "unidades": 12
+ },
+ "2007448839009": {
+  "nome": "Batata Pringles Original 104gr CX/18",
+  "unidades": 1
+ },
+ "2008476339707": {
+  "nome": "Império 350ml  FD/12",
+  "unidades": 1
+ },
+ "2008608028202": {
+  "nome": "Smirnoff Vodka 998ml",
+  "unidades": 12
+ },
+ "2009370863169": {
+  "nome": "Baly Cereja s/ açucar 2L FD/06",
+  "unidades": 1
+ },
+ "2009386090504": {
+  "nome": "Jack Daniel's Tradicional 1L",
+  "unidades": 12
+ },
+ "2009750120004": {
+  "nome": "Vim do Vale 700ml",
+  "unidades": 12
+ },
+ "2010160345604": {
+  "nome": "Coca Cola Zero 350ml FD/06",
+  "unidades": 1
+ },
+ "2010378776962": {
+  "nome": "Fanta Laranja 350ml FD/12",
+  "unidades": 1
+ },
+ "2010486312540": {
+  "nome": "Coco Leve - Baly 190g CX/30",
+  "unidades": 1
+ },
+ "2011980128309": {
+  "nome": "Tanqueray Bossa Nova 700ml",
+  "unidades": 6
+ },
+ "2013454125807": {
+  "nome": "Conhaque Dreher 900ml",
+  "unidades": 12
+ },
+ "2013516686444": {
+  "nome": "Itaipava 350ml Fd/12",
+  "unidades": 1
+ },
+ "2013649541504": {
+  "nome": "Red Bull Maçã 250ml FD/24",
+  "unidades": 1
+ },
+ "2014306301806": {
+  "nome": "Jack Daniel's Honey 1L",
+  "unidades": 12
+ },
+ "2014703337408": {
+  "nome": "Furioso Tradicional 473ml FD/06",
+  "unidades": 1
+ },
+ "2016075972508": {
+  "nome": "Beefeater Dry 750ml",
+  "unidades": 12
+ },
+ "2016110362004": {
+  "nome": "Monster Trad. Zero 473ml FD/6",
+  "unidades": 1
+ },
+ "2016473633162": {
+  "nome": "Sabor Whisky + Energético 1L - Invictus",
+  "unidades": 1
+ },
+ "2016629469409": {
+  "nome": "Black Label 12 Anos 1L",
+  "unidades": 12
+ },
+ "2016796038361": {
+  "nome": "H2OH! Limão 500ml FD/12",
+  "unidades": 1
+ },
+ "2017011094001": {
+  "nome": "Água  1,5L FD/06",
+  "unidades": 1
+ },
+ "2018019091405": {
+  "nome": "Água 510ml FD/12",
+  "unidades": 1
+ },
+ "2018463248202": {
+  "nome": "Furioso Tradicional 2L FD/06",
+  "unidades": 1
+ },
+ "2018718154005": {
+  "nome": "Ballantine's Finest 1L",
+  "unidades": 12
+ },
+ "2019811546605": {
+  "nome": "Chopp de Vinho Roma 600ml FD/06 - Furioso",
+  "unidades": 1
+ },
+ "2020845096967": {
+  "nome": "Gin Eternity Bossa Nova Guava  900ml",
+  "unidades": 6
+ },
+ "2021351553203": {
+  "nome": "Ballena Coco 750ml",
+  "unidades": 6
+ },
+ "2022003051405": {
+  "nome": "Baly Citrus 2L FD/06",
+  "unidades": 1
+ },
+ "2022332938903": {
+  "nome": "Amstel Ultra Lata 269ml FD/12",
+  "unidades": 1
+ },
+ "2022924328600": {
+  "nome": "Gin Invictus Strawberry 900ml",
+  "unidades": 6
+ },
+ "2024242826004": {
+  "nome": "Tanqueray Dry 750ml",
+  "unidades": 12
+ },
+ "2024574761301": {
+  "nome": "Cantina Agrícola Bordô Suave 1L",
+  "unidades": 12
+ },
+ "2025263722962": {
+  "nome": "Gin Invictus Tradicional 900ml",
+  "unidades": 6
+ },
+ "2025725171000": {
+  "nome": "Baly Coco e Açai 2L FD/06",
+  "unidades": 1
+ },
+ "2026486339203": {
+  "nome": "Xereta Cola 2L FD/06",
+  "unidades": 1
+ },
+ "2027040201004": {
+  "nome": "Original 269ml FD/15",
+  "unidades": 1
+ },
+ "2027214480808": {
+  "nome": "Coca Cola 200ml FD/12",
+  "unidades": 1
+ },
+ "20275": {
+  "nome": "Sprite Zero 2L FD/06",
+  "unidades": 1
+ },
+ "2028246018007": {
+  "nome": "Gin Gordon's Tradicional",
+  "unidades": 12
+ },
+ "2028495860808": {
+  "nome": "Furioso Uva e Pêssego 2L FD/06",
+  "unidades": 1
+ },
+ "2028547783406": {
+  "nome": "Tônica Antarctica Zero 350ml FD/12",
+  "unidades": 1
+ },
+ "2028752430904": {
+  "nome": "Brahma 300ml CX/24",
+  "unidades": 1
+ },
+ "2028919583801": {
+  "nome": "Gin Eternity Dark Royale Berry 900ml",
+  "unidades": 6
+ },
+ "2030964916008": {
+  "nome": "Gold Label  750ml",
+  "unidades": 6
+ },
+ "2031617084501": {
+  "nome": "Água c/ gás 510ml FD/12",
+  "unidades": 1
+ },
+ "2031671071509": {
+  "nome": "Heineken Long 250ml FD/24",
+  "unidades": 1
+ },
+ "2032711051444": {
+  "nome": "Gin Invictus Melancia 900ml",
+  "unidades": 6
+ },
+ "2032731222701": {
+  "nome": "Óleo Liza 900ml CX/6",
+  "unidades": 1
+ },
+ "2032754606403": {
+  "nome": "Skol 300ml CX/24",
+  "unidades": 1
+ },
+ "2033050041769": {
+  "nome": "Budweiser 269ml FD/08",
+  "unidades": 1
+ },
+ "2033708137905": {
+  "nome": "Old Parr 12 Anos 1L",
+  "unidades": 12
+ },
+ "2033718834412": {
+  "nome": "Itubaina Zero 350ml FD/12",
+  "unidades": 1
+ },
+ "2033775483202": {
+  "nome": "Ballena Chocolate 750ml",
+  "unidades": 6
+ },
+ "2033781005009": {
+  "nome": "Coco Leve - Senses 190g CX/30",
+  "unidades": 1
+ },
+ "2034363968309": {
+  "nome": "Poty Tubaina 2L FD/06",
+  "unidades": 1
+ },
+ "2034474514600": {
+  "nome": "Heineken 350ml UND",
+  "unidades": 1
+ },
+ "2035252540200": {
+  "nome": "Brahma 350ml FD/18",
+  "unidades": 1
+ },
+ "2036509386008": {
+  "nome": "Guaraná Antarctica Zero 350ml FD/12",
+  "unidades": 1
+ },
+ "2037221212804": {
+  "nome": "Caixa Térmica",
+  "unidades": 1
+ },
+ "2039106061804": {
+  "nome": "Brahma Zero 350ml FD/12",
+  "unidades": 1
+ },
+ "2039402449801": {
+  "nome": "Furioso Melancia 2L FD/06",
+  "unidades": 1
+ },
+ "2040106663707": {
+  "nome": "Poty Maçã 2L FD/06",
+  "unidades": 1
+ },
+ "2040642084509": {
+  "nome": "Furioso Melancia 473ml FD/06",
+  "unidades": 1
+ },
+ "2041370438206": {
+  "nome": "Sabor Maça Verde 1L - Invictus",
+  "unidades": 1
+ },
+ "2041656266929": {
+  "nome": "Dunhill Carlton c/10",
+  "unidades": 1
+ },
+ "2041802824300": {
+  "nome": "Cowboys Pêssego 350ml FD/06 - Furioso",
+  "unidades": 1
+ },
+ "2042299688208": {
+  "nome": "Furioso Trad. Zero 473ml FD/06",
+  "unidades": 1
+ },
+ "2043733751809": {
+  "nome": "Antárctica Agudos 350ml FD/12",
+  "unidades": 1
+ },
+ "2044859908603": {
+  "nome": "Gin Invictus Tropical 900ml",
+  "unidades": 6
+ },
+ "2046051605908": {
+  "nome": "Skol 350ml FD/18",
+  "unidades": 1
+ },
+ "2046090060508": {
+  "nome": "Amstel Ultra Lata 350ml FD/12",
+  "unidades": 1
+ },
+ "2046184104002": {
+  "nome": "Gran Peregrino Doce de Leite",
+  "unidades": 6
+ },
+ "2048725629500": {
+  "nome": "Furioso Uva e Pêssego 473ml FD/06",
+  "unidades": 1
+ },
+ "2048738248309": {
+  "nome": "Poty Citrus 2L FD/06",
+  "unidades": 1
+ },
+ "2049406849200": {
+  "nome": "Sabor Tropical 1L - Invictus",
+  "unidades": 1
+ },
+ "2049521903603": {
+  "nome": "Vim do Vale 2L",
+  "unidades": 6
+ },
+ "2049589548105": {
+  "nome": "Jagermeister 700ml",
+  "unidades": 6
+ },
+ "2051045082207": {
+  "nome": "Furioso Laranja Ultra Zero 473ml FD/06",
+  "unidades": 1
+ },
+ "2051494588008": {
+  "nome": "Beats Senses 269ml FD/08",
+  "unidades": 1
+ },
+ "2051511169609": {
+  "nome": "Marlboro Melancia c/10",
+  "unidades": 50
+ },
+ "2053490145407": {
+  "nome": "Royal Salute 21 Anos 700ml",
+  "unidades": 1
+ },
+ "2054326571643": {
+  "nome": "H2OH! Limoneto 500ml",
+  "unidades": 1
+ },
+ "2055325255503": {
+  "nome": "Antarctica 350ml FD/18",
+  "unidades": 1
+ },
+ "2055755242401": {
+  "nome": "Velho Barreiro 910ml",
+  "unidades": 12
+ },
+ "2055986519501": {
+  "nome": "Amstel Ret. 600ml CX/24",
+  "unidades": 1
+ },
+ "2056325557802": {
+  "nome": "Baly Melancia 2L FD/06",
+  "unidades": 1
+ },
+ "2057411303501": {
+  "nome": "Heineken Ultimate Long 330ml FD/24",
+  "unidades": 1
+ },
+ "2057684091501": {
+  "nome": "Furioso Maça Verde 473ml FD/06",
+  "unidades": 1
+ },
+ "2058111239008": {
+  "nome": "Jack Daniel’s Fire 1L",
+  "unidades": 1
+ },
+ "2058956751000": {
+  "nome": "Heineken Zero Long 330ml  FD/24",
+  "unidades": 1
+ },
+ "2059270629846": {
+  "nome": "Copo 770ml Ultra 25und",
+  "unidades": 20
+ },
+ "2059417131805": {
+  "nome": "Campari 998ml",
+  "unidades": 12
+ },
+ "2059484664305": {
+  "nome": "Red Bull Pomelo 250ml FD/04",
+  "unidades": 6
+ },
+ "2061917568203": {
+  "nome": "Guaraná 2L UND",
+  "unidades": 1
+ },
+ "2062369354208": {
+  "nome": "Red Bull Amora 250ml FD/04",
+  "unidades": 6
+ },
+ "2063557641605": {
+  "nome": "Gin Invictus Morango c/ pêssego 900ml",
+  "unidades": 6
+ },
+ "2063931984502": {
+  "nome": "Michelob Long 330ml FD/24",
+  "unidades": 1
+ },
+ "2064852635504": {
+  "nome": "Jack Daniel's Blackberry 1L",
+  "unidades": 12
+ },
+ "2065546949600": {
+  "nome": "Tanqueray Sevilla 700ml",
+  "unidades": 6
+ },
+ "2065583595709": {
+  "nome": "Jurupinga 975ml",
+  "unidades": 12
+ },
+ "2066713507104": {
+  "nome": "Coco Leve - Amora CX/30",
+  "unidades": 1
+ },
+ "2067368385307": {
+  "nome": "Gin Eternity Morango c/ pêssego 900ml",
+  "unidades": 6
+ },
+ "2067625098421": {
+  "nome": "Óleo Soya 900ml CX/20",
+  "unidades": 1
+ },
+ "2069521859502": {
+  "nome": "Furioso Tropical 2L FD/06",
+  "unidades": 1
+ },
+ "2069655588767": {
+  "nome": "Império 350ml FD/15",
+  "unidades": 1
+ },
+ "2069783408500": {
+  "nome": "Poty Guaraná 2L FD/06",
+  "unidades": 1
+ },
+ "2070419766154": {
+  "nome": "Furioso Melancia Zero 473ml FD/06",
+  "unidades": 1
+ },
+ "2071060936309": {
+  "nome": "Red Bull Morango e Pêssego 250ml FD/24",
+  "unidades": 1
+ },
+ "2071266925800": {
+  "nome": "Busca Brisa 1L",
+  "unidades": 6
+ },
+ "2071553635801": {
+  "nome": "Coco Leve - Coco 190g CX/30",
+  "unidades": 1
+ },
+ "2071568939321": {
+  "nome": "Batata Pringles Cebola 104gr CX/18",
+  "unidades": 1
+ },
+ "2072275635506": {
+  "nome": "Furioso Tropical 473ml FD/06",
+  "unidades": 1
+ },
+ "2073466341602": {
+  "nome": "Red Bull Nectarina 250ml FD/24",
+  "unidades": 1
+ },
+ "2073540868704": {
+  "nome": "Gin Rocks Green Apple 1L",
+  "unidades": 6
+ },
+ "2073942198706": {
+  "nome": "Moema 350ml FD/12 - Furioso",
+  "unidades": 1
+ },
+ "2074469193106": {
+  "nome": "Fanta Laranja 2L FD/06",
+  "unidades": 1
+ },
+ "2074582345604": {
+  "nome": "Red Bull Melão c/ Maracujá 250ml FD/04",
+  "unidades": 6
+ },
+ "2075215129806": {
+  "nome": "Ciroc Red Berry 750ml",
+  "unidades": 12
+ },
+ "2075911602702": {
+  "nome": "Gin Gordon’s Pink",
+  "unidades": 6
+ },
+ "2077479366607": {
+  "nome": "Baly Tadaly 2L FD/06",
+  "unidades": 1
+ },
+ "2077726269101": {
+  "nome": "Beats Green Mix Long 269ml FD/24",
+  "unidades": 1
+ },
+ "2079671575405": {
+  "nome": "Red Bull Baunilha 250ml FD/24",
+  "unidades": 1
+ },
+ "2080233237105": {
+  "nome": "Rifa R$35,00",
+  "unidades": 1
+ },
+ "2080547806103": {
+  "nome": "Gin Rocks Watermelon 1L",
+  "unidades": 6
+ },
+ "2081118263509": {
+  "nome": "Passport Scotch 1L",
+  "unidades": 12
+ },
+ "2081742194606": {
+  "nome": "3.0 Puro Malte 350ml Fd/12",
+  "unidades": 1
+ },
+ "2082646092500": {
+  "nome": "Monster The Doctor 473ml FD/06",
+  "unidades": 4
+ },
+ "2083109450400": {
+  "nome": "Coca Cola Zero 200ml FD/12",
+  "unidades": 1
+ },
+ "2084345942407": {
+  "nome": "Baly Tradicional 2L FD/06",
+  "unidades": 1
+ },
+ "2085098995009": {
+  "nome": "Stella Puro Gold Long 330ml FD/24",
+  "unidades": 1
+ },
+ "2085175214405": {
+  "nome": "Xereta Uva 2L FD/06",
+  "unidades": 1
+ },
+ "2085443167501": {
+  "nome": "Crystal 350ml FD/12",
+  "unidades": 1
+ },
+ "2086290135767": {
+  "nome": "1985 Licor",
+  "unidades": 6
+ },
+ "2087268113305": {
+  "nome": "Tixan Ypê 800g",
+  "unidades": 1
+ },
+ "2087562491703": {
+  "nome": "Licor 43 Chocolate 700ml",
+  "unidades": 6
+ },
+ "2088355970702": {
+  "nome": "Beats Red Mix 269ml FD/08",
+  "unidades": 1
+ },
+ "2088472989403": {
+  "nome": "White Horse 1L",
+  "unidades": 12
+ },
+ "2090575342504": {
+  "nome": "Aperol Spritz",
+  "unidades": 6
+ },
+ "2090728694603": {
+  "nome": "Poty Limão 2L FD/06",
+  "unidades": 1
+ },
+ "2090818387507": {
+  "nome": "Sabor Melancia 1L - Invictus",
+  "unidades": 1
+ },
+ "2090999214005": {
+  "nome": "Água Copo 200ml CX/48",
+  "unidades": 1
+ },
+ "2091089498008": {
+  "nome": "Antárctica 300ml CX/24",
+  "unidades": 1
+ },
+ "2092009905002": {
+  "nome": "Red Bull Zero 250ml FD/24",
+  "unidades": 1
+ },
+ "2092294187800": {
+  "nome": "Zombie Attack 950ml",
+  "unidades": 6
+ },
+ "2092682590700": {
+  "nome": "96 Shot Licor",
+  "unidades": 6
+ },
+ "2092712777859": {
+  "nome": "Marlboro Red Box c/10",
+  "unidades": 50
+ },
+ "2093083419706": {
+  "nome": "Corona Zero Long 330ml CX/24",
+  "unidades": 1
+ },
+ "2093795295308": {
+  "nome": "Red Label Johnnie Walker 1L",
+  "unidades": 12
+ },
+ "2094699441402": {
+  "nome": "Skol 269ml FD/15",
+  "unidades": 1
+ },
+ "2096302928607": {
+  "nome": "Monster Strawberry Zero  473ml FD/06",
+  "unidades": 1
+ },
+ "2097664748605": {
+  "nome": "Licor 43 Tradicional 700ml",
+  "unidades": 6
+ },
+ "2097694455047": {
+  "nome": "Tampico 2L FD/06",
+  "unidades": 1
+ },
+ "2098848875001": {
+  "nome": "Furioso Tangerina e Limão 473ml FD/06",
+  "unidades": 1
+ },
+ "221": {
+  "nome": "Heineken 350ml FD/12",
+  "unidades": 1
+ },
+ "2215": {
+  "nome": "Tônica Antarctica 350ml FD/12",
+  "unidades": 1
+ },
+ "222": {
+  "nome": "Heineken Long  330ml FD/24",
+  "unidades": 1
+ },
+ "223": {
+  "nome": "Heineken 600ml CX/24",
+  "unidades": 1
+ },
+ "25553": {
+  "nome": "Gin Eternity Coco e Açaí 900ml",
+  "unidades": 6
+ },
+ "3015391001": {
+  "nome": "Xereta Laranja 2L FD/06",
+  "unidades": 1
+ },
+ "3015391003": {
+  "nome": "Xereta Limão 2L FD/06",
+  "unidades": 1
+ },
+ "305": {
+  "nome": "Corona Long 330ml CX/24",
+  "unidades": 1
+ },
+ "3401": {
+  "nome": "Red Bull Tradicional 250ml FD/24",
+  "unidades": 1
+ },
+ "3418": {
+  "nome": "Red Bull Sugarfree 250ml FD/24",
+  "unidades": 1
+ },
+ "3456": {
+  "nome": "Monster Tradicional 473ml FD/06",
+  "unidades": 1
+ },
+ "3601": {
+  "nome": "Ice Smirnoff Long 275ml FD/24",
+  "unidades": 1
+ },
+ "4001": {
+  "nome": "51 Cachaça Pirassununga 965ml",
+  "unidades": 12
+ },
+ "5010314017408": {
+  "nome": "Macallan Sherry Oak Collection 12 Anos 700ml",
+  "unidades": 1
+ },
+ "5010314308469": {
+  "nome": "Macallan Double Cask Collection 15 anos 700ml",
+  "unidades": 1
+ },
+ "5829305": {
+  "nome": "Blue Label Johnnie Walker 750ml",
+  "unidades": 1
+ },
+ "5891": {
+  "nome": "Chopp de Vinho Draft 600ml FD/06",
+  "unidades": 1
+ },
+ "618231762644": {
+  "nome": "Ballena Morango 750ml",
+  "unidades": 6
+ },
+ "631974": {
+  "nome": "Praya Long 330ml FD/06",
+  "unidades": 4
+ },
+ "71062": {
+  "nome": "Budweiser Long 330ml FD/24",
+  "unidades": 1
+ },
+ "71063": {
+  "nome": "Budweiser 350ml FD/12",
+  "unidades": 1
+ },
+ "7633": {
+  "nome": "Pérgola Tinto Suave 1L",
+  "unidades": 12
+ },
+ "7891050001108": {
+  "nome": "São Francisco 970 ml",
+  "unidades": 12
+ },
+ "7891050004734": {
+  "nome": "Malibu 750ml",
+  "unidades": 12
+ },
+ "7894900051513": {
+  "nome": "Fanta Uva 2L FD/06",
+  "unidades": 1
+ },
+ "7894900681000": {
+  "nome": "Sprite 2L FD/06",
+  "unidades": 1
+ },
+ "78960": {
+  "nome": "Amstel Ultra Long 275ml  FD/12",
+  "unidades": 1
+ },
+ "7896045506590": {
+  "nome": "Heineken 269ml  FD/08",
+  "unidades": 1
+ },
+ "85078": {
+  "nome": "Licor 43 Horchata 700ml",
+  "unidades": 1
+ },
+ "87054": {
+  "nome": "Beats Senses Long 269ml FD/24",
+  "unidades": 1
+ },
+ "87083": {
+  "nome": "Amstel 350ml FD/12",
+  "unidades": 1
+ },
+ "87196": {
+  "nome": "Amstel  269ml FD/12",
+  "unidades": 1
+ },
+ "88168": {
+  "nome": "Original 350ml FD/12",
+  "unidades": 1
+ },
+ "88216": {
+  "nome": "Monster Mango Loco 473ml FD/06",
+  "unidades": 1
+ },
+ "88324": {
+  "nome": "Stella Artois Long 330ml FD/24",
+  "unidades": 1
+ },
+ "88355": {
+  "nome": "Beats GT Long 269ml FD/24",
+  "unidades": 1
+ },
+ "88716": {
+  "nome": "Guaraná Antarctica 200ml FD/12",
+  "unidades": 1
+ },
+ "88740": {
+  "nome": "Baly Tropical 2L FD/06",
+  "unidades": 1
+ },
+ "88743": {
+  "nome": "Baly Maçã Verde 2L FD/06",
+  "unidades": 1
+ },
+ "89144": {
+  "nome": "Heineken Zero 350ml FD/12",
+  "unidades": 1
+ },
+ "89975": {
+  "nome": "Baly Morango e Pêssego 2L FD/06",
+  "unidades": 1
+ },
+ "89999": {
+  "nome": "Gin Rocks Strawberry 1L",
+  "unidades": 6
+ },
+ "9113": {
+  "nome": "Beefeater Pink 700ml",
+  "unidades": 6
+ }
+}
